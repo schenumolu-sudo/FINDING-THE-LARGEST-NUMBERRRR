@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> IT FINDS THE LARGEST NUMBER </title>
+        <style>
+            body{
+    background-image: url(https://tse2.mm.bing.net/th/id/OIP.BOfreVxGtbFAcFpvAOWangHaFj?rs=1&pid=ImgDetMain&o=7&rm=3);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+h1{
+    background-color: white;
+}
+label{
+    background-color: white;
+}
+h2{
+    background-color: white;
+}
+        </style>
+    </head>
+    <body>
+        <center>
+        <h1> Which Is The Largest Number? </h1>
+        <label> Enter Numbers (comma-separated): </label>
+        <input id="num1" placeholder="e.g 1,2,3,4" type="text">
+        <button onclick="findLargestNumber()"> Find Largest Number </button>
+        <h2 id="ans"> </h2>
+        </center>
+        <script>
+            function findLargestNumber(){
+                let numbers = document.getElementById("num1").value;
+                let largest = numbers.split(",").map(Number);
+                let largestNum = Math.max(...largest);
+                document.getElementById("ans").innerHTML = "the largest number is " + largestNum;
+            }
+        </script>
+    </body>
+</html>
